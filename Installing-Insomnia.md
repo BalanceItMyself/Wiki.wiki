@@ -1,3 +1,5 @@
+Follow the procedure to install insomnia (api testing tool) in linux (ubuntu 14.04 +)
+    
     -- Add to sources
     echo "deb https://dl.bintray.com/getinsomnia/Insomnia /" | sudo tee -a /etc/apt/sources.list.d/insomnia.list
 
