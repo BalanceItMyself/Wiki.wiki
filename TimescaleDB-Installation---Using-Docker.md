@@ -9,4 +9,5 @@ Inside postgres prompt:
     alter database balanceit_db owner to bi_api;
     create schema cloud;
     set search_path to public,cloud;
+    \c balanceit_db;
 
