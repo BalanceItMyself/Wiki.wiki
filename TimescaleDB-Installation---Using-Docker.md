@@ -10,5 +10,6 @@ Inside postgres prompt:
     \c balanceit_db;    
     create schema cloud;
     set search_path to public,cloud;
+    grant all on schema cloud to vijay;
     
 
