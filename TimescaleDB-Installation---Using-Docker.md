@@ -10,6 +10,7 @@ Inside postgres prompt:
     \c balanceit_db;    
     create schema cloud;
     set search_path to public,cloud;
-    grant all on schema cloud to vijay;
+    grant all privileges on all tables in schema public to vijay;
+    grant all privileges on all tables in schema cloud to vijay;
     
 
