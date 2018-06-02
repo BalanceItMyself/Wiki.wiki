@@ -6,5 +6,5 @@ Base schema for user table in database
                   user_mail text not null,
                   user_age int,
                   user_sex text,
-                  user_occupatiom text
+                  user_occupation text
                   );
