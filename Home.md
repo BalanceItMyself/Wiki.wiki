@@ -1,5 +1,6 @@
 # General
 ### [Installing Insomnia](Installing-Insomnia)
+### [Python API Tutorial](API-Tutorial)
 
 # Cloud
 ### [TimescaleDB Installation - Using Docker](TimescaleDB-Installation---Using-Docker)
