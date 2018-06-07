@@ -4,7 +4,5 @@ Base schema for user table in database
                   user_id text primary key,
                   user_name text not null,
                   user_mail text not null,
-                  user_age int,
-                  user_sex text,
-                  user_occupation text
+                  user_password text not null,
                   );
